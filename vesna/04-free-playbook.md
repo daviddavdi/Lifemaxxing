@@ -51,7 +51,7 @@ Every day (4–5h total, but simple):
 
 ## PROMPTS
 FACE:
-close-up portrait photo of a 28-year-old woman, mature adult face, defined cheekbones, strong jawline, green eyes, long wavy dark auburn hair, small beauty mark under left eye, full lips, light natural makeup, gold hoop earrings, confident amused half-smile, looking down at the camera, soft golden hour light, shot on 85mm lens, shallow depth of field, ultra realistic skin texture, natural pores
+close-up portrait photo of a 32-year-old woman, mature adult face, defined cheekbones, strong jawline, green eyes, long wavy copper auburn hair, full lips, light natural makeup, gold hoop earrings, confident amused half-smile, looking down at the camera, soft golden hour light, shot on 85mm lens, shallow depth of field, ultra realistic skin texture, natural pores
 
 NEGATIVE:
 cartoon, anime, 3d render, doll, plastic skin, airbrushed, childlike, young-looking, teen, deformed, extra fingers, bad hands, blurry, watermark, text, oversaturated

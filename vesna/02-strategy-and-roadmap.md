@@ -8,7 +8,7 @@ Tradeoff: smaller audience → win on quality, personality, interaction. Target 
 ## Hard rules (account-killers)
 - Disclose AI everywhere. Never claim she's a real woman.
 - 100% fictional face – no real person, celebrity or lookalike.
-- Clearly adult (28). Nothing youthful-coded.
+- Clearly adult (32). Nothing youthful-coded.
 - No copyrighted characters.
 - Public areas (pfp, banner, free previews) SFW.
 - No gore, no vore, no graphic death; destruction cartoonish, no visible victims harmed.
@@ -17,7 +17,7 @@ Tradeoff: smaller audience → win on quality, personality, interaction. Target 
 - Re-check https://legal.fanvue.com/creator-terms before launch.
 
 ## Character
-- Look: 28, tall, athletic-curvy, long dark-auburn hair, green eyes, beauty mark under left eye, gold jewelry, signature anklets.
+- Look: 32, tall, athletic-curvy, long wavy copper-auburn hair, bright green eyes, gold hoop earrings, gold necklace, signature gold anklet. Master face: vesna_face.png (locked).
 - Lore: goddess from an old realm who woke in our world, any size 6ft–1000ft, "her tinies" are her worshippers.
 - Voice: low, warm, slight accent, "little one" / "tiny", short lines, constant size references.
 
